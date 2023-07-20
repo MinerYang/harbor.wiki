@@ -17,7 +17,7 @@ redis-cli -h <host> -p 6379 -a foobar
 10.**.**.**:6379> ping
 PONG
 
-redis-cli -h <host> -p 6379 --user virginia -- pass foobar
+redis-cli -h <host> -p 6379 --user virginia --pass foobar
 10.**.**.**:6379> ping
 PONG
 ```
