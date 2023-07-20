@@ -9,7 +9,7 @@ you need guarantee that `requirepass` set up in the redis.conf is same as the pa
 requirepass:foobar
 
 ## set user password same as requirepass
-acl setuser virginia >mypassword
+acl setuser virginia >foobar
 
 ## test connection
 redis-cli -h <host> -p 6379 -a foobar
