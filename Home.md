@@ -4,7 +4,7 @@ There's a known issue that upstream distribution(util v2.8.2)do not support redi
 
 This issue would not affect harbor functionalities, such as image pull/push, scan, or GC, but would have minor impact on distribution push/pull performance, especially for cloud storage like s3. So if you care about the registry performance, please follow the guidance to set up your Redis server that allow your to bypass this limitation, otherwise you could just ignore it. 
 
-you need guarantee that `requirepass` set up in the redis.conf is same as the password set for acl user and could connect to redis server successfully.
+you need guarantee that `requirepass` set up in the redis.conf is same as the password set for acl user, and could connect to redis server successfully.
 ```shell
 ## redis.conf
 requirepass:foobar
